@@ -1,8 +1,5 @@
 import result_formatter
 import pandas as pd
-import numpy as np
-import seaborn as sns
-from matplotlib import pyplot as plt
 import os
 
 pd.set_option('display.max_columns', None)
@@ -46,18 +43,6 @@ def calculate_ranking(path: str) -> pd.DataFrame:
     
     for key in keys:
         ranking[key] = 0
-    '''
-    ranking['match_wins'] = 0
-    ranking['match_losses'] = 0
-    ranking['match_ties'] = 0
-    ranking['bo3_wins'] = 0
-    ranking['bo3_losses'] = 0
-    ranking['bo3_ties'] = 0
-    ranking['Points'] = 0
-    ranking['match_wr'] = 0
-    ranking['bo3_wr'] = 0
-    ranking['op_wr'] = 0
-    '''
 
     # Extract Score for every Player, format 'W:L:T'
     for player in ranking['Player']:
