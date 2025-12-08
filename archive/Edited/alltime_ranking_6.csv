@@ -1,0 +1,7 @@
+Player,match_wins,match_losses,match_ties,bo3_wins,bo3_losses,bo3_ties,Points,match_wr,bo3_wr,op_wr
+Matthias,33,15,0,15,3,0,45,0.695,0.835,0.405
+Michael,23,23,3,8,7,3,27,0.47,0.443,0.443
+Hannes,23,24,2,8,8,2,26,0.467,0.443,0.497
+Laurin,21,24,1,7,10,1,22,0.457,0.388,0.425
+Marc,21,24,3,6,9,3,21,0.43,0.332,0.462
+Duran,17,28,1,5,12,1,16,0.353,0.277,0.482
