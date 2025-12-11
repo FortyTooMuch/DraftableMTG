@@ -210,4 +210,4 @@ if __name__ =="__main__":
     alltime_ranking = merge_all_rankings(RAW_DATA_PATH)
     alltime_ranking = sort_ranking(alltime_ranking)
 
-    alltime_ranking.to_csv('./Edited/alltime_ranking_' + str(no_of_drafts) + '.csv', index=False)
+    alltime_ranking.to_csv('./archive/Edited/alltime_ranking_' + str(no_of_drafts) + '.csv', index=False)
