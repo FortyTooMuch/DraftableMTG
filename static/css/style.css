@@ -1,0 +1,113 @@
+/* ===== MOBILE FIRST BASE ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+}
+
+/* Navbar */
+.navbar {
+    background: #1f2933;
+    color: white;
+    padding: 14px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Layout */
+.container {
+    padding: 20px;
+}
+
+.standings-box {
+    background: white;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+/* Table */
+.table-wrapper {
+    overflow-x: auto;   /* ✅ REQUIRED for mobile tables */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 700px;   /* keeps spacing on desktop */
+}
+
+th, td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    font-size: 13px;
+    text-align: center;
+}
+
+th {
+    background: #1f2933;
+    color: white;
+    cursor: pointer;
+}
+
+th:hover {
+    background: #374151;
+}
+
+tr:hover {
+    background: #f1f1f1;
+}
+
+/* ===== TABLET & DESKTOP ===== */
+@media (min-width: 768px) {
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 14px 40px;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        margin-top: 40px;
+    }
+
+    .standings-box {
+        width: 95%;
+        max-width: 1200px;
+        padding: 24px;
+    }
+
+    th, td {
+        font-size: 14px;
+        padding: 10px;
+    }
+}

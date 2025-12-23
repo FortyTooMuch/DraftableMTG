@@ -1,0 +1,80 @@
+standings = {
+    "Matthias": {
+        "match_wins": 0,
+        "match_losses": 15,
+        "match_ties": 0,
+        "bo3_wins": 15,
+        "bo3_losses": 3,
+        "bo3_ties": 0,
+        "points": 45,
+        "match_wr": 4.17,
+        "bo3_wr": 0.835,
+        "op_wr": 0.405,
+        "extra_match_wins": 5.5
+    },
+    "Michael": {
+        "match_wins": 0,
+        "match_losses": 23,
+        "match_ties": 3,
+        "bo3_wins": 8,
+        "bo3_losses": 7,
+        "bo3_ties": 3,
+        "points": 27,
+        "match_wr": 2.82,
+        "bo3_wr": 0.443,
+        "op_wr": 0.443,
+        "extra_match_wins": 3.833
+    },
+    "Hannes": {
+        "match_wins": 0,
+        "match_losses": 24,
+        "match_ties": 2,
+        "bo3_wins": 8,
+        "bo3_losses": 8,
+        "bo3_ties": 2,
+        "points": 26,
+        "match_wr": 2.8,
+        "bo3_wr": 0.443,
+        "op_wr": 0.497,
+        "extra_match_wins": 3.833
+    },
+    "Laurin": {
+        "match_wins": 0,
+        "match_losses": 24,
+        "match_ties": 1,
+        "bo3_wins": 7,
+        "bo3_losses": 10,
+        "bo3_ties": 1,
+        "points": 22,
+        "match_wr": 2.74,
+        "bo3_wr": 0.388,
+        "op_wr": 0.425,
+        "extra_match_wins": 3.5
+    },
+    "Marc": {
+        "match_wins": 0,
+        "match_losses": 24,
+        "match_ties": 3,
+        "bo3_wins": 6,
+        "bo3_losses": 9,
+        "bo3_ties": 3,
+        "points": 21,
+        "match_wr": 2.58,
+        "bo3_wr": 0.332,
+        "op_wr": 0.462,
+        "extra_match_wins": 3.5
+    },
+    "Duran": {
+        "match_wins": 0,
+        "match_losses": 28,
+        "match_ties": 1,
+        "bo3_wins": 5,
+        "bo3_losses": 12,
+        "bo3_ties": 1,
+        "points": 16,
+        "match_wr": 2.12,
+        "bo3_wr": 0.277,
+        "op_wr": 0.482,
+        "extra_match_wins": 2.833
+    }
+}
